@@ -232,6 +232,10 @@ Despite our efforts, we understand very little about how the brain communicates 
 <div class="photo-slider-wrap">
   <div class="photo-slider" id="conferenceSlider">
     <figure>
+      <img src="../images/brain_byte.jpg" alt="SfN 2026">
+      <figcaption>Society for Neuroscience 2026, Washington DC</figcaption>
+    </figure>
+    <figure>
       <img src="../images/netsci2026.jpg" alt="NetSci 2026">
       <figcaption>NetSci 2026, Boston, MA</figcaption>
     </figure>
