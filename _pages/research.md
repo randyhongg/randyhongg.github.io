@@ -201,7 +201,8 @@ Artificial neural networks have provided us with an approach towards translating
 </div>
 
 <div class="research-images">
-  <video src="../images/NeuralTrajectoryOnTorus.mp4">
+  <img src="../images/neural_network_visual.png">
+  <img src="../images/data_plot_visual.png">
 </div>
 
 </div>
@@ -217,8 +218,7 @@ If trajectories of neural data representations are plotted in an n-dimensional s
 </div>
 
 <div class="research-images">
-  <img src="../images/neural_network_visual.png"> # change here
-  <img src="../images/data_plot_visual.png">
+  <video src="../images/NeuralTrajectoryOnTorus.mp4">
 </div>
 
 </div>
