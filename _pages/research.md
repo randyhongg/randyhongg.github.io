@@ -44,7 +44,7 @@ author_profile: false
 }
 
 .research-images-center img {
-  max-width: 50%;
+  max-width: 70%;
   height: auto;
 }
 .cta-button {
