@@ -39,6 +39,14 @@ author_profile: false
   border-radius: 6px;
   display: block;
 }
+  .research-images-center {
+  text-align: center;
+}
+
+.research-images-center img {
+  max-width: 100%;
+  height: auto;
+}
 .cta-button {
   display: flex;
   align-items: center;
@@ -217,9 +225,8 @@ If trajectories of neural data representations are plotted in an n-dimensional s
 
 </div>
 
-<div class="research-images">
+<div class="research-images-center">
   <img src="../images/NeuralTrajectoryOnTorusWhite-ezgif.com-cut.gif">
-  <img src="../images/PCA3DTo2D.gif">
 </div>
 
 </div>
