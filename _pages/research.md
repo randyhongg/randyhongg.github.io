@@ -209,7 +209,7 @@ Artificial neural networks have provided us with an approach towards translating
 
 <div class="research-unit">
 
-<p class="research-eyebrow">Geometries, Dynamics, and a Mathematical Theory of Intelligence</p>
+<p class="research-eyebrow">Mathematical Theory of Geometric Intelligence</p>
 
 <div class="research-body">
 
