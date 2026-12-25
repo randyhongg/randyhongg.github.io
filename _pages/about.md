@@ -411,4 +411,4 @@ I am interested in decoding neural signals and interfacing with the brain. My ca
 
   startAuto();
 })();
-</script>
+</script> 
