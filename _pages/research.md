@@ -209,6 +209,23 @@ Artificial neural networks have provided us with an approach towards translating
 
 <div class="research-unit">
 
+<p class="research-eyebrow">Geometries, Neural Dynamics, and a Theory of Geometric Intelligence</p>
+
+<div class="research-body">
+
+If trajectories of neural data representations are plotted in an n-dimensional space, manifolds like a torus emerge that capture some sense of structure amidst high dimensional neural computations. These manifolds similarly appear in modern artificial intelligence networks, suggesting that intelligence perhaps emerges from a certain structure of computation, regardless of the medium of the neuron. Unexplained structures in science have often led to deeper and richer understandings of the natural world when pursuing an explanation, seen in Copernicus's observation of elliptical orbit being later explained by Newton's laws of gravitation, which would eventually be superseded by Einstein's theory of general relativity. I am interested in using differential geometry, topology, and linear dynamical systems to create mathematical theories of intelligence using the brain.
+
+</div>
+
+<div class="research-images">
+  <img src="../images/neural_network_visual.png"> # change here
+  <img src="../images/data_plot_visual.png">
+</div>
+
+</div>
+
+<div class="research-unit">
+
 <p class="research-eyebrow">Network dynamics</p>
 
 <div class="research-body">
