@@ -218,7 +218,7 @@ If trajectories of neural data representations are plotted in an n-dimensional s
 </div>
 
 <div class="research-images">
-  <video src="../images/NeuralTrajectoryOnTorus.mp4">
+  <img src="../images/NeuralTrajectoryOnTorusWhite-ezgif.com-cut.gif">
 </div>
 
 </div>
