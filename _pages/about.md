@@ -270,17 +270,17 @@ I am interested in decoding neural signals and interfacing with the brain. My ca
   <a class="contact-card reveal" href="https://www.linkedin.com/in/randy-hong/" target="_blank">
     <p class="contact-label">Network</p>
     <p class="contact-title">LinkedIn <span class="contact-arrow">→</span></p>
-    <p class="contact-desc">Connect with me for professional inquiries.</p>
+    <p class="contact-desc">Connect with me on LinkedIn!</p>
   </a>
   <a class="contact-card reveal" href="https://github.com/randyhongg" target="_blank">
     <p class="contact-label">Repository</p>
     <p class="contact-title">GitHub <span class="contact-arrow">→</span></p>
-    <p class="contact-desc">Browse the source code behind my projects and research.</p>
+    <p class="contact-desc">Connect with me on Github!</p>
   </a>
   <a class="contact-card reveal" href="mailto:randytranhong@gmail.com">
     <p class="contact-label">Direct</p>
     <p class="contact-title">Email <span class="contact-arrow">→</span></p>
-    <p class="contact-desc">Reach out directly to chat about research or collaboration.</p>
+    <p class="contact-desc">Reach out through email!</p>
   </a>
 </div>
 
@@ -316,10 +316,6 @@ I am interested in decoding neural signals and interfacing with the brain. My ca
     <figure>
       <img src="../images/yonsei.jpg" alt="Yonsei">
       <figcaption>Study Abroad at Yonsei University in South Korea, March 2025</figcaption>
-    </figure>
-    <figure>
-      <img src="../images/vietnam.jpg" alt="Saigon">
-      <figcaption>Midnight in Saigon, January 2025</figcaption>
     </figure>
     <figure>
       <img src="../images/mid_autumn.jpg" alt="Mid Autumn">
