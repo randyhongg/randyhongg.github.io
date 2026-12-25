@@ -213,7 +213,7 @@ Artificial neural networks have provided us with an approach towards translating
 
 <div class="research-body">
 
-If trajectories of neural data representations are plotted in an n-dimensional space, shapes like a torus emerge that capture some sense of structure amidst high dimensional neural computations. These shapes similarly appear in modern artificial intelligence networks, suggesting that intelligence perhaps emerges from a certain structure of computation, regardless of the medium of the neuron. Unexplained structures in science have often undergirded deeper and richer understandings of the natural world, seen in Copernicus's observation of elliptical orbit being later explained by Newton's laws of gravitation, which would be superseded by Einstein's theory of general relativity. I am interested in using differential geometry, topology, and linear dynamical systems to create mathematical theories of intelligence using the brain.
+If trajectories of neural data representations are plotted in an n-dimensional space, shapes like a torus emerge that capture some sense of structure amidst high dimensional neural computations. These shapes similarly appear in modern artificial intelligence networks, suggesting that intelligence perhaps emerges from a certain structure of computation, regardless of the medium of the neuron. Unexplained structures in science have often undergirded deeper and richer understandings of the natural world, seen in Copernicus's observation of elliptical orbit being later explained by Newton's laws of gravitation, superseded by Einstein's theory of general relativity. I am interested in using differential geometry, topology, and linear dynamical systems to create mathematical theories of neural intelligence.
 
 </div>
 
